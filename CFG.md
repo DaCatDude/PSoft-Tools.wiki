@@ -1,0 +1,5 @@
+This is a page about CFGs. They are control flow graphs that represent code graphically and show the different paths that can occur based on the input provided.
+
+The start of a CFG is an entry block. The end of a CFG is an exit block. Statements are put into rectangles and if statements are put into diamonds, since they are decision blocks. The main concept involved in a CFG is branch coverage, which is checking if the statements of an if-else get run or not. For example, if we have 3 if-else, we have 6 branches. Let's say we have input that covers 3 if parts and 2 else parts, which means we have a branch coverage of 5/6.
+
+For this project, we need to work on determining branch coverage based on the given code and input. This is done by checking once you are inside an if or else statement and using some sort of counter to find the branch coverage. In terms of implementation, one idea could be using an array of boolean values, which are set initially to false but are turned into true if an if or else statement has been entered. Another idea could be to create a counter, but there would need to be some sort of checking to ensure that there are no repeats.
