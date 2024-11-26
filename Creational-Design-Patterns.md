@@ -10,4 +10,9 @@
 
 5) **Singleton**: Ensures that a class has only one instance and provides a global point of access to that instance. This is commonly used for shared resources like configuration managers, logging services, or database connections.
 
-To demonstrate these methods, 
+To demonstrate these methods, here are some simple examples of each pattern creating a "notification" object:
+
+1) The Factory Method lets subclasses decide which class to instantiate.
+ <img width="468" alt="Screenshot 2024-11-26 at 3 33 20 PM" src="https://github.com/user-attachments/assets/fe7fdfe3-88d3-4edf-b0d0-f95b386bd46c">
+<img width="534" alt="Screenshot 2024-11-26 at 3 33 53 PM" src="https://github.com/user-attachments/assets/41262df7-bfaa-4916-b8ad-1db1bf6dc71f">
+
