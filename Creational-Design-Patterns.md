@@ -21,5 +21,15 @@ To demonstrate these methods, here are some simple examples of each pattern crea
 <img width="538" alt="Screenshot 2024-11-26 at 3 36 51 PM" src="https://github.com/user-attachments/assets/5a72cac8-3d06-4753-a604-b7f6b5dfdb10">
 <img width="514" alt="Screenshot 2024-11-26 at 3 37 13 PM" src="https://github.com/user-attachments/assets/42e40186-b197-48b3-a114-5180954d3c47">
 
+3) The Builder Pattern constructs complex objects step-by-step.
+<img width="692" alt="Screenshot 2024-11-26 at 3 41 04 PM" src="https://github.com/user-attachments/assets/94b6d72b-15e3-40bd-85a6-add58fc74505">
+<img width="490" alt="Screenshot 2024-11-26 at 3 41 19 PM" src="https://github.com/user-attachments/assets/77618a4e-6203-44a5-b8a1-d13670e70648">
+
+4) The Prototype Pattern creates new objects by cloning existing ones.
+<img width="598" alt="Screenshot 2024-11-26 at 3 42 03 PM" src="https://github.com/user-attachments/assets/7f87c38f-0b7a-45bf-8c23-750e9f578d49">
+
+
+5) The Singleton Pattern ensures only one instance of a class exists and provides a global access point.
+<img width="696" alt="Screenshot 2024-11-26 at 3 42 41 PM" src="https://github.com/user-attachments/assets/ae7c241c-74c1-4533-b405-0bb6a2cb33d7">
 
 
