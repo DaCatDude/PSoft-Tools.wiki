@@ -1,1 +1,1 @@
-Structural Design Patterns focus on 
+Structural Design Patterns focus on composing classes and objects to form larger structures while maintaining the independence of the involved components.
