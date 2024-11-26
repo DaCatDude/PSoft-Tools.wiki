@@ -16,6 +16,7 @@ To demonstrate these methods, here are some simple examples of each pattern crea
  <img width="468" alt="Screenshot 2024-11-26 at 3 33 20 PM" src="https://github.com/user-attachments/assets/fe7fdfe3-88d3-4edf-b0d0-f95b386bd46c">
 <img width="534" alt="Screenshot 2024-11-26 at 3 33 53 PM" src="https://github.com/user-attachments/assets/41262df7-bfaa-4916-b8ad-1db1bf6dc71f">
 
+
 2) Abstract Factory creates families of related objects without specifying their concrete classes.
 <img width="538" alt="Screenshot 2024-11-26 at 3 36 51 PM" src="https://github.com/user-attachments/assets/5a72cac8-3d06-4753-a604-b7f6b5dfdb10">
 <img width="514" alt="Screenshot 2024-11-26 at 3 37 13 PM" src="https://github.com/user-attachments/assets/42e40186-b197-48b3-a114-5180954d3c47">
