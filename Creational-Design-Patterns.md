@@ -10,11 +10,7 @@
 
 5) **Singleton**: Ensures that a class has only one instance and provides a global point of access to that instance. This is commonly used for shared resources like configuration managers, logging services, or database connections.
 
-To demonstrate creational design patterns, let's start with a simple base code for managing notifications (e.g., Email and SMS). This basic implementation directly instantiates and manages Notification objects without any design patterns. We'll modify this base code using each creational pattern, showing how it transforms the code to provide flexibility, abstraction, and better control over object creation.
-
-We begin with a simple Notification class that represents a generic notification. This class includes properties for the type of notification, recipient, and message, and a method to send the notification.
-<img width="724" alt="Screenshot 2024-12-06 at 4 07 52 PM" src="https://github.com/user-attachments/assets/af2c0171-3a0b-4496-ab07-bf84544ff7ff">
-
+To demonstrate these methods, here are some simple examples of each pattern creating a "notification" object:
 
 1) The Factory Method lets subclasses decide which class to instantiate.
  <img width="468" alt="Screenshot 2024-11-26 at 3 33 20 PM" src="https://github.com/user-attachments/assets/fe7fdfe3-88d3-4edf-b0d0-f95b386bd46c">
