@@ -13,3 +13,9 @@
 6. **Flyweight**: Minimizes memory usage by sharing as much data as possible with other similar objects. This pattern is ideal for applications with large numbers of similar objects that would otherwise consume excessive memory.
 
 7. **Proxy**: Provides a surrogate or placeholder object that controls access to another object. This pattern is often used to implement lazy initialization, logging, or access control in a system.
+
+To demonstrate structural design patterns, let's start with a common base code for managing shapes (e.g., Circle and Rectangle). We'll modify this base code using each structural pattern, showing how it transforms the code to address specific scenarios.
+
+We begin with a simple interface for shapes and two concrete implementations:
+<img width="395" alt="Screenshot 2024-12-06 at 3 56 56 PM" src="https://github.com/user-attachments/assets/2eea73eb-dc34-4a7d-953d-2b2cbd07ac7a">
+
