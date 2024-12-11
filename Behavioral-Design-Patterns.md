@@ -31,4 +31,23 @@ We'll begin with a Task class that represents a simple task, and a Processor exe
 <img width="670" alt="Screenshot 2024-12-10 at 11 18 19 PM" src="https://github.com/user-attachments/assets/f12481a0-728b-4f1d-9c24-d49d54d016b2">
 <img width="644" alt="Screenshot 2024-12-10 at 11 18 34 PM" src="https://github.com/user-attachments/assets/b47ada07-73dd-4f72-8b13-c4c1e4b441f6">
 
+2. Command encapsulates tasks as command objects for flexibility in execution, queuing, and logging.
+<img width="597" alt="Screenshot 2024-12-10 at 11 21 45 PM" src="https://github.com/user-attachments/assets/74b128c0-52e7-4ed3-b4ba-305700172481">
+<img width="677" alt="Screenshot 2024-12-10 at 11 22 05 PM" src="https://github.com/user-attachments/assets/fdba7afc-2e33-43e0-98ab-a7c8d79f712f">
+
+3. Interpreter defines a simple language for task execution.
+
+
+4. Iterator provides a way to traverse tasks.
+
+
+5. Mediator centralizes communication between tasks and processors.
+
+
+6. Memento captures task states for undo functionality.
+
+
+7. Observer notifies observers about task updates.
+
+
 
