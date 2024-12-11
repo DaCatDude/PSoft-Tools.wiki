@@ -1,23 +1,23 @@
 **Behavioral design patterns** focus on communication and interaction between objects, defining clear protocols for their collaboration. By managing how objects interact and transfer responsibility, these patterns enhance flexibility, reduce coupling, and make systems easier to understand and maintain. Behavioral patterns emphasize the delegation of responsibilities among objects to simplify complex workflows. The 11 behavioral patterns are:
 
-1. **Chain of Responsibility**: Passes a request along a chain of handlers, where each handler either processes the request or passes it to the next handler in the chain. This pattern promotes loose coupling between senders and receivers.
+1. **Chain of Responsibility**: Sends a request through a chain of potential handlers, where each handler decides whether to process the request or pass it to the next. This pattern helps eliminate dependencies between the sender and receivers.
 
-2. **Command**: Encapsulates a request as an object, allowing parameterization of requests, delayed execution, or logging. This pattern decouples the sender of a request from its receiver.
+2. **Command**: Encapsulates a request or operation as an object, allowing it to be parameterized, queued, or executed at a later time. This pattern separates the logic of the request from its execution.
 
-3. **Interpreter**: Defines a grammar for a language and provides an interpreter to process sentences in that language. This pattern is useful for designing systems that interpret custom scripting or query languages.
+3. **Interpreter**: Provides a way to evaluate sentences or expressions defined by a grammar. This pattern is ideal for designing systems that interpret specific languages or protocols.
 
-4. **Iterator**: Provides a way to access the elements of a collection sequentially without exposing its underlying representation. This pattern simplifies traversal of complex data structures.
+4. **Iterator**: Allows sequential traversal of elements in a collection without revealing the underlying data structure. This pattern standardizes how collections are accessed.
 
-5. **Mediator**: Defines an object that encapsulates how a set of objects interact, promoting loose coupling by preventing direct interactions between objects. All communication is handled by the mediator.
+5. **Mediator**: Centralizes communication between multiple objects, preventing them from interacting directly. This pattern simplifies dependencies and promotes loose coupling between components.
 
-6. **Memento**: Captures and externalizes an object's internal state without violating encapsulation, allowing the object to be restored to this state later. This pattern is often used in undo mechanisms.
+6. **Memento**: Stores the state of an object so it can be restored later without violating encapsulation. This pattern is commonly used for undo or rollback features.
 
-7. **Observer**: Establishes a one-to-many dependency between objects so that when one object changes state, all its dependents are notified automatically. This pattern is commonly used in event-driven systems.
+7. **Observer**: Creates a subscription mechanism where objects (observers) are automatically notified when another object (subject) changes its state. This pattern is commonly used in event-driven systems.
 
-8. **State**: Allows an object to alter its behavior when its internal state changes. The object appears to change its class dynamically.
+8. **State**: Enables an object to change its behavior based on its current state. This pattern encapsulates state-specific behavior within separate classes.
 
-9. **Strategy**: Defines a family of algorithms, encapsulates each one, and makes them interchangeable. This pattern allows the algorithm to vary independently from clients that use it.
+9. **Strategy**: Defines a set of interchangeable algorithms or strategies, allowing the client to switch between them without altering the overall system. This pattern is useful for scenarios where multiple approaches are possible.
 
-10. **Template Method**: Defines the skeleton of an algorithm in a method, deferring some steps to subclasses. This pattern allows subclasses to redefine certain steps without changing the algorithm's structure.
+10. **Template Method**: Outlines the steps of an algorithm in a base class, while allowing subclasses to customize specific steps. This pattern ensures the overall structure of the algorithm is maintained.
 
-11. **Visitor**: Represents an operation to be performed on elements of an object structure, allowing you to define a new operation without changing the classes of the elements it operates on. This pattern is useful for adding functionality to complex object hierarchies.
+11. **Visitor**: Separates an operation from the objects it operates on, allowing you to add new behaviors without modifying their classes. This pattern is useful for extending functionalities in object hierarchies.
