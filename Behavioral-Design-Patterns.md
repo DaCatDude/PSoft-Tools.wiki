@@ -55,5 +55,22 @@ functionality.
 <img width="667" alt="Screenshot 2024-12-10 at 11 25 58 PM" src="https://github.com/user-attachments/assets/d9db66e8-e5f7-45ee-876d-070adb80a703">
 <img width="573" alt="Screenshot 2024-12-10 at 11 26 08 PM" src="https://github.com/user-attachments/assets/0416c49e-3204-41c7-8178-d00d0f628159">
 
+8. State allows objects to alter their behavior based on their internal state.
+<img width="613" alt="Screenshot 2024-12-10 at 11 26 59 PM" src="https://github.com/user-attachments/assets/33e1818b-80ac-4146-bfc5-f6893e7e3a5d">
+<img width="587" alt="Screenshot 2024-12-10 at 11 27 11 PM" src="https://github.com/user-attachments/assets/f15084bf-dec9-4db9-8761-592d58b24aa0">
+
+9. Strategy defines interchangeable algorithms for executing tasks.
+<img width="627" alt="Screenshot 2024-12-10 at 11 27 50 PM" src="https://github.com/user-attachments/assets/4769dd72-4475-46dc-8b82-501b285c2ab6">
+<img width="613" alt="Screenshot 2024-12-10 at 11 28 01 PM" src="https://github.com/user-attachments/assets/3a03bbc8-4785-4b91-8d4c-af97df182f11">
+
+10. Template Method defines a skeleton for task execution steps.
+<img width="600" alt="Screenshot 2024-12-10 at 11 28 34 PM" src="https://github.com/user-attachments/assets/3a8efc78-84d5-49c2-8e2f-d42caf73b5ad">
+<img width="515" alt="Screenshot 2024-12-10 at 11 28 44 PM" src="https://github.com/user-attachments/assets/f74c737c-a91e-4e07-a33d-abe26e2cea10">
+
+11. Visitor separates operations from the object structure.
+
+
+
+
 
 
