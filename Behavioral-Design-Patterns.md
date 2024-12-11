@@ -36,18 +36,24 @@ We'll begin with a Task class that represents a simple task, and a Processor exe
 <img width="677" alt="Screenshot 2024-12-10 at 11 22 05 PM" src="https://github.com/user-attachments/assets/fdba7afc-2e33-43e0-98ab-a7c8d79f712f">
 
 3. Interpreter defines a simple language for task execution.
-
+<img width="537" alt="Screenshot 2024-12-10 at 11 22 50 PM" src="https://github.com/user-attachments/assets/42f95b51-60ef-471b-85bf-5c1d6c3628f0">
+<img width="646" alt="Screenshot 2024-12-10 at 11 23 01 PM" src="https://github.com/user-attachments/assets/5bef7d48-f3b1-481f-9bdb-d9005aca1e4b">
 
 4. Iterator provides a way to traverse tasks.
-
+<img width="700" alt="Screenshot 2024-12-10 at 11 23 24 PM" src="https://github.com/user-attachments/assets/a0d89920-6a6a-4dc0-87f9-7f42b6ec4b06">
 
 5. Mediator centralizes communication between tasks and processors.
+<img width="693" alt="Screenshot 2024-12-10 at 11 24 39 PM" src="https://github.com/user-attachments/assets/be2a8c47-bb6f-480a-bb96-2ff503dedffe">
 
-
-6. Memento captures task states for undo functionality.
-
+6. Memento captures task states for undo 
+<img width="677" alt="Screenshot 2024-12-10 at 11 25 01 PM" src="https://github.com/user-attachments/assets/2cf25da7-f369-4ce7-b8c7-d414f9584dd2">
+functionality.
+<img width="527" alt="Screenshot 2024-12-10 at 11 25 12 PM" src="https://github.com/user-attachments/assets/80966188-8d2f-4710-bf33-fb420501a0d0">
 
 7. Observer notifies observers about task updates.
+<img width="500" alt="Screenshot 2024-12-10 at 11 25 39 PM" src="https://github.com/user-attachments/assets/7dd4a2c5-a978-4630-b8ca-a5ef8c3a7a1b">
+<img width="667" alt="Screenshot 2024-12-10 at 11 25 58 PM" src="https://github.com/user-attachments/assets/d9db66e8-e5f7-45ee-876d-070adb80a703">
+<img width="573" alt="Screenshot 2024-12-10 at 11 26 08 PM" src="https://github.com/user-attachments/assets/0416c49e-3204-41c7-8178-d00d0f628159">
 
 
 
