@@ -21,3 +21,10 @@
 10. **Template Method**: Outlines the steps of an algorithm in a base class, while allowing subclasses to customize specific steps. This pattern ensures the overall structure of the algorithm is maintained.
 
 11. **Visitor**: Separates an operation from the objects it operates on, allowing you to add new behaviors without modifying their classes. This pattern is useful for extending functionalities in object hierarchies.
+
+To illustrate behavioral design patterns, let's start with a simple example: a Task Processing System. This base system will process various tasks (e.g., "Email Task," "Print Task"). Each pattern will transform this base code to address specific scenarios.
+
+We'll begin with a Task class that represents a simple task, and a Processor executes the tasks.
+<img width="475" alt="Screenshot 2024-12-10 at 11 10 56 PM" src="https://github.com/user-attachments/assets/eda3bbe0-5feb-4b71-9ef1-75b3f9ede780">
+
+
