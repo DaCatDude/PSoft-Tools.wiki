@@ -68,6 +68,8 @@ functionality.
 <img width="515" alt="Screenshot 2024-12-10 at 11 28 44 PM" src="https://github.com/user-attachments/assets/f74c737c-a91e-4e07-a33d-abe26e2cea10">
 
 11. Visitor separates operations from the object structure.
+<img width="532" alt="Screenshot 2024-12-10 at 11 29 26 PM" src="https://github.com/user-attachments/assets/805a8b1f-bfbc-494d-b184-8caf6f03d6f4">
+<img width="518" alt="Screenshot 2024-12-10 at 11 29 37 PM" src="https://github.com/user-attachments/assets/ea8fb41a-052d-4c5c-99ee-14866b4467e6">
 
 
 
