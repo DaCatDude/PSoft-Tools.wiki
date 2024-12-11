@@ -27,4 +27,7 @@ To illustrate behavioral design patterns, let's start with a simple example: a T
 We'll begin with a Task class that represents a simple task, and a Processor executes the tasks.
 <img width="475" alt="Screenshot 2024-12-10 at 11 10 56 PM" src="https://github.com/user-attachments/assets/eda3bbe0-5feb-4b71-9ef1-75b3f9ede780">
 
+1. Chain of Responsibility allows Tasks to be processed by multiple handlers, each deciding whether to handle or pass the task along the chain.
+<img width="666" alt="Screenshot 2024-12-10 at 11 13 34 PM" src="https://github.com/user-attachments/assets/98e1176b-aea3-49d1-b77c-838932107586">
+<img width="428" alt="Screenshot 2024-12-10 at 11 13 51 PM" src="https://github.com/user-attachments/assets/5b0ff84d-9dbf-49b1-bd10-818107c3ca9b">
 
